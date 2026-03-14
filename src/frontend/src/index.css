@@ -1,0 +1,109 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Jaipur Pink City palette — OKLCH raw L C H values */
+    --background: 0.97 0.008 60;
+    --foreground: 0.22 0.04 40;
+
+    --card: 0.99 0.005 60;
+    --card-foreground: 0.22 0.04 40;
+
+    --popover: 0.99 0.005 60;
+    --popover-foreground: 0.22 0.04 40;
+
+    /* Terracotta / saffron primary */
+    --primary: 0.6 0.16 38;
+    --primary-foreground: 0.99 0.005 60;
+
+    /* Warm sand secondary */
+    --secondary: 0.9 0.04 75;
+    --secondary-foreground: 0.35 0.06 40;
+
+    --muted: 0.93 0.018 60;
+    --muted-foreground: 0.5 0.04 45;
+
+    /* Gold accent */
+    --accent: 0.78 0.14 75;
+    --accent-foreground: 0.22 0.04 40;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.99 0.005 60;
+
+    --border: 0.88 0.03 60;
+    --input: 0.88 0.03 60;
+    --ring: 0.6 0.16 38;
+
+    --radius: 0.75rem;
+
+    --chart-1: 0.6 0.16 38;
+    --chart-2: 0.7 0.14 75;
+    --chart-3: 0.55 0.18 28;
+    --chart-4: 0.75 0.12 55;
+    --chart-5: 0.65 0.1 45;
+
+    --sidebar: 0.97 0.008 60;
+    --sidebar-foreground: 0.22 0.04 40;
+    --sidebar-primary: 0.6 0.16 38;
+    --sidebar-primary-foreground: 0.99 0.005 60;
+    --sidebar-accent: 0.9 0.04 75;
+    --sidebar-accent-foreground: 0.35 0.06 40;
+    --sidebar-border: 0.88 0.03 60;
+    --sidebar-ring: 0.6 0.16 38;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", sans-serif;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Playfair Display", serif;
+  }
+}
+
+@layer utilities {
+  .nav-shadow {
+    box-shadow: 0 2px 20px oklch(0.22 0.04 40 / 0.1);
+  }
+  .hero-overlay {
+    background: linear-gradient(
+      to bottom,
+      oklch(0.15 0.05 38 / 0.45) 0%,
+      oklch(0.1 0.06 35 / 0.7) 60%,
+      oklch(0.08 0.05 35 / 0.85) 100%
+    );
+  }
+  .section-tint {
+    background-color: oklch(0.95 0.015 55);
+  }
+  .card-warm-shadow {
+    box-shadow: 0 4px 20px oklch(0.6 0.16 38 / 0.12);
+  }
+  .card-warm-shadow-hover {
+    box-shadow: 0 12px 40px oklch(0.6 0.16 38 / 0.22);
+  }
+  .gold-text {
+    color: oklch(0.68 0.14 75);
+  }
+  .terracotta-text {
+    color: oklch(0.55 0.16 38);
+  }
+  .scroll-mt-nav {
+    scroll-margin-top: 80px;
+  }
+}
